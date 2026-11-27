@@ -36,5 +36,5 @@ Li's Place es un proyecto de tienda online para explorar libros, agregarlos a un
 
 Iba a colocar todo en carpetas pero los hiice desde raiz y si los cambio temo que se me rompa tos. (espero sepan disculpar el desorden)
 
-Espero que les guste mi proyecto. No borre lo anterior sino que fui contruyendo sobre para que se articulara porque me gustaba mucho como quedo.
+Espero que les guste mi proyecto. No borre lo anterior sino que fui contruyendo sobre para que se articulara porque me gustaba mucho como quedó.
 Gracias!!!!! :-) 
