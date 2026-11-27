@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce todos los libros disponibles en Li's Place y encuentra tu próxima lectura.">
+    <meta name="keywords" content="libros, catálogo, comprar libros, Li's Place">
+    <meta name="theme-color" content="#100c25">
+    <title>Productos | Li's Place</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="module" src="../script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Li's Place, ir al inicio">Li's <span>Place</span></a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./productos.html" aria-current="page">Productos</a></li>
+                <li><a href="./about.html">Acerca de</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+                <li><a class="cart-link" href="./carrito.html">Carrito <span class="cart-count" data-cart-count>0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">El catálogo</p>
+            <h1>Libros para explorar</h1>
+            <p>Descubre cada título y agrega tus favoritos al carrito.</p>
+        </section>
+        <section class="content-section" aria-label="Catálogo de libros">
+            <div class="product-grid" data-product-grid aria-live="polite">
+                <p class="loading-message">Cargando libros...</p>
+            </div>
+            <p class="form-status" data-product-status role="status"></p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Li's Place · Libros para viajar con la imaginación.</p>
+        <a href="./contacto.html">Escríbeme</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pnl-cuantica",
+    "title": "PNL Cuántica",
+    "description": "Una mirada a la programación neurolingüística y sus posibilidades.",
+    "price": 12900,
+    "image": "img/1v pnl.png"
+  },
+  {
+    "id": "teoria-cuantica-personalidad",
+    "title": "La teoría cuántica de la personalidad",
+    "description": "Ideas para explorar la personalidad desde una perspectiva diferente.",
+    "price": 14500,
+    "image": "img/1v teoria.png"
+  },
+  {
+    "id": "ser-humano-ia",
+    "title": "El ser humano en tiempos de IA",
+    "description": "Una reflexión sobre las personas y la inteligencia artificial.",
+    "price": 15800,
+    "image": "img/1v el ser.png"
+  },
+  {
+    "id": "conectando-yo-interdimensional",
+    "title": "Conectando tu yo interdimensional",
+    "description": "Un recorrido de introspección, imaginación y autodescubrimiento.",
+    "price": 13900,
+    "image": "img/1v Conectando.png"
+  }
+]

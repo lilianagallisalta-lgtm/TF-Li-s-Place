@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora Li's Place, una tienda online de libros para descubrir nuevas ideas y otros mundos.">
+    <meta name="keywords" content="Li's Place, tienda online, libros, lectura, libros de desarrollo personal">
+    <meta name="theme-color" content="#100c25">
+    <title>Li's Place | Libros para explorar otros mundos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script type="module" src="./script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="Li's Place, ir al inicio">Li's <span>Place</span></a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <ul>
+                <li><a href="./index.html" aria-current="page">Inicio</a></li>
+                <li><a href="./pages/productos.html">Productos</a></li>
+                <li><a href="./pages/about.html">Acerca de</a></li>
+                <li><a href="./pages/contacto.html">Contacto</a></li>
+                <li><a class="cart-link" href="./pages/carrito.html">Carrito <span class="cart-count" data-cart-count>0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">Una pequeña librería, un universo de ideas</p>
+            <h1>Bienvenidos a mi extraño planeta</h1>
+            <p>Gracias por visitar mi mundo. Aquí podrán encontrar libros nacidos de la curiosidad, la imaginación y las ganas de explorar.</p>
+            <a class="button button-primary" href="./pages/productos.html">Explorar los libros</a>
+        </section>
+
+        <section class="content-section" aria-labelledby="featured-title">
+            <div class="section-heading">
+                <p class="eyebrow">Lecturas para descubrir</p>
+                <h2 id="featured-title">Mis libros</h2>
+                <p>Elige tu próxima lectura y agrégala al carrito.</p>
+            </div>
+            <div class="product-grid" data-product-grid aria-live="polite">
+                <p class="loading-message">Cargando libros...</p>
+            </div>
+            <p class="form-status" data-product-status role="status"></p>
+        </section>
+
+        <section class="content-section reviews-section" aria-labelledby="reviews-title">
+            <div class="section-heading">
+                <p class="eyebrow">Palabras que inspiran</p>
+                <h2 id="reviews-title">Reseñas</h2>
+                <p>Un espacio para compartir lo que nos deja cada lectura.</p>
+            </div>
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <p class="review-label">Reseña de ejemplo</p>
+                    <blockquote>“Una invitación a mirar las ideas conocidas desde otra perspectiva.”</blockquote>
+                    <p class="review-author">Lectora de Li's Place</p>
+                </article>
+                <article class="review-card">
+                    <p class="review-label">Reseña de ejemplo</p>
+                    <blockquote>“Un libro que despierta preguntas y acompaña la reflexión.”</blockquote>
+                    <p class="review-author">Lector de Li's Place</p>
+                </article>
+                <article class="review-card">
+                    <p class="review-label">Reseña de ejemplo</p>
+                    <blockquote>“Me gustó descubrir una mirada creativa sobre temas actuales.”</blockquote>
+                    <p class="review-author">Lectora de Li's Place</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Li's Place · Libros para viajar con la imaginación.</p>
+        <a href="./pages/contacto.html">Escríbeme</a>
+    </footer>
+</body>
+</html>
